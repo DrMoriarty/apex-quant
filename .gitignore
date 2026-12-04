@@ -12,3 +12,9 @@ texts/
 .drcode/worktrees/
 .drcode/merge_reports/
 .drcode/stats.json
+.drcode/search_index.json
+.drcode/pending_notifications.json
+.drcode/mcp.json
+.drcode/mcp-servers.json
+.drcode/code_index.json
+.drcode/goals/*.state.json
